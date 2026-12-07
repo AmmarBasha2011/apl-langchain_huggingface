@@ -1,0 +1,20 @@
+{
+  "name": "langchain_huggingface",
+  "package": "langchain-huggingface",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_huggingface — مكتبة langchain_huggingface للغة APL للغة APL",
+  "description": "مكتبة langchain_huggingface للغة APL. كلمات عربية للغة APL تلف حزمة langchain_huggingface.",
+  "entry": "langchain_huggingface_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-huggingface"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_huggingface"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_huggingface"
+}
